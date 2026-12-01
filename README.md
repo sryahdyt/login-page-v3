@@ -96,3 +96,16 @@
 atelier-member-entry/
 ├── index.html      # All code (HTML + CSS + JS) in 1 file
 ├── README.md       # This file
+
+## 📄 License
+
+This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
+
+You are free to use, modify, and distribute this code, but:
+- Any derivative work **must also be open-source** under GPL-3.0
+- You **must** include the original copyright notice and license
+- You **cannot** make it closed-source / proprietary
+
+See the `LICENSE` file for full terms.
+
+**Made with ❤️ by Surya - Atelier Project**
