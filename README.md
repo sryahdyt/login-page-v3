@@ -89,14 +89,6 @@
 - Colors: Desk Brown `#2E1A05`, Peach `#FFE5DE`, Cream `#FFF5E1`, Atelier Red `#A52E36`, Gold `#A66B2E`
 
 ---
-
-## 📁 File Structure
-
-```bash
-atelier-member-entry/
-├── index.html      # All code (HTML + CSS + JS) in 1 file
-├── README.md       # This file
-
 ## 📄 License
 
 This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
@@ -109,3 +101,10 @@ You are free to use, modify, and distribute this code, but:
 See the `LICENSE` file for full terms.
 
 **Made with ❤️ by Surya - Atelier Project**
+
+## 📁 File Structure
+
+```bash
+atelier-member-entry/
+├── index.html      # All code (HTML + CSS + JS) in 1 file
+├── README.md       # This file
