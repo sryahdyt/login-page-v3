@@ -91,14 +91,21 @@
 ---
 ## 📄 License
 
-This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
+© 2026 Surya Hidayanto. All Rights Reserved.
 
-You are free to use, modify, and distribute this code, but:
-- Any derivative work **must also be open-source** under GPL-3.0
-- You **must** include the original copyright notice and license
-- You **cannot** make it closed-source / proprietary
+This project is for **viewing and portfolio purposes only**.
 
-See the `LICENSE` file for full terms.
+You may NOT:
+- Copy, clone, or redistribute this code
+- Modify or create derivative works
+- Use this code for personal or commercial projects
+- Use this code for training AI / datasets
+
+Without prior written permission from the author.
+
+For permission requests, contact: sryahdyt@atelier.co
+
+---
 
 **Made with ❤️ by Surya - Atelier Project**
 
