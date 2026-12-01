@@ -2,9 +2,11 @@
 
 > An auth landing page with a **card deck / folio** concept — Sign In & Create Account stacked in one deck of cards that can be dragged, shuffled, and has a parallax effect.
 
-**Live Demo:** https://sryahdyt.github.io/login-page-v3/
-**Tech:** HTML + CSS + Vanilla JS (No Framework, No Build Step)
 
+![HTML](https://img.shields.io/badge/HTML-5-orange)
+![CSS](https://img.shields.io/badge/CSS-3-blue)
+![JS](https://img.shields.io/badge/JS-Vanilla-yellow)
+![License](https://img.shields.io/badge/License-MIT-green)
 ---
 
 ## ✨ Key Features
