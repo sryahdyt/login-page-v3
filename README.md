@@ -2,7 +2,7 @@
 
 > An auth landing page with a **card deck / folio** concept — Sign In & Create Account stacked in one deck of cards that can be dragged, shuffled, and has a parallax effect.
 
-**Live Demo:** https://sryahdyt.github.io/atelier-member-entry/
+**Live Demo:** https://sryahdyt.github.io/login-page-v3/
 **Tech:** HTML + CSS + Vanilla JS (No Framework, No Build Step)
 
 ---
